@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # erdos-820-lean
 
 Standalone zero-Mathlib Lean 4.37.1 formalization proving from-scratch Fermat's Little Theorem, the Fermat lower-bound barrier (`p - 1 | n => p <= H(n)`), unboundedness of `H(n)`, the general common-order obstruction for `H(n) = 3` (including the odd-`n` blockers `11 | n` via `p = 23` and `23 | n` via `p = 47`), and the universal upper bound `H(n) <= 2^n - 1` for Erdos Problem #820.
